@@ -6,7 +6,6 @@ require (
 	go.dtapp.net/gojson v1.0.2
 	go.dtapp.net/golog v1.0.103
 	go.dtapp.net/gorequest v1.0.40
-	go.dtapp.net/gotrace_id v1.0.6
 )
 
 require (
@@ -55,6 +54,7 @@ require (
 	go.dtapp.net/gorandom v1.0.2 // indirect
 	go.dtapp.net/gostring v1.0.12 // indirect
 	go.dtapp.net/gotime v1.0.6 // indirect
+	go.dtapp.net/gotrace_id v1.0.6 // indirect
 	go.dtapp.net/gourl v1.0.0 // indirect
 	golang.org/x/arch v0.6.0 // indirect
 	golang.org/x/crypto v0.17.0 // indirect
@@ -64,7 +64,7 @@ require (
 	golang.org/x/sys v0.15.0 // indirect
 	golang.org/x/text v0.14.0 // indirect
 	golang.org/x/tools v0.16.1 // indirect
-	google.golang.org/protobuf v1.31.0 // indirect
+	google.golang.org/protobuf v1.33.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	gorm.io/datatypes v1.2.0 // indirect
 	gorm.io/driver/mysql v1.5.2 // indirect
