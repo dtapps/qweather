@@ -6,7 +6,6 @@ require (
 	go.dtapp.net/gojson v1.0.2
 	go.dtapp.net/golog v1.0.103
 	go.dtapp.net/gorequest v1.0.40
-	go.dtapp.net/gotrace_id v1.0.6
 )
 
 require (
@@ -28,7 +27,7 @@ require (
 	github.com/goccy/go-json v0.10.2 // indirect
 	github.com/jackc/pgpassfile v1.0.0 // indirect
 	github.com/jackc/pgservicefile v0.0.0-20231201235250-de7065d80cb9 // indirect
-	github.com/jackc/pgx/v5 v5.5.1 // indirect
+	github.com/jackc/pgx/v5 v5.5.4 // indirect
 	github.com/jackc/puddle/v2 v2.2.1 // indirect
 	github.com/jinzhu/inflection v1.0.0 // indirect
 	github.com/jinzhu/now v1.1.5 // indirect
@@ -55,6 +54,7 @@ require (
 	go.dtapp.net/gorandom v1.0.2 // indirect
 	go.dtapp.net/gostring v1.0.12 // indirect
 	go.dtapp.net/gotime v1.0.6 // indirect
+	go.dtapp.net/gotrace_id v1.0.6 // indirect
 	go.dtapp.net/gourl v1.0.0 // indirect
 	golang.org/x/arch v0.6.0 // indirect
 	golang.org/x/crypto v0.17.0 // indirect
